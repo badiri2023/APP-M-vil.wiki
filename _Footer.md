@@ -1,0 +1,6 @@
+Se ha seleccionado la tipografía de Type 8 bit operator, con la paleta de colores de blanco negro y gris. se ha seleccionado dicha paleta y tipografía para darle un tono mas retro y clásico.
+La vista de móvil tendrá 6 vistas:
+
+La primera vista será para la introducción de credenciales y la cara de la aplicación en si misma, donde al iniciar tenemos el nombre de la aplicación con  tipografía 8 bit operator de forma centralizada, debajo de ello de forma ordenado verticalmente y centrado, dos input para introducir la http y el nombre del jugador, una vez introducidos tenemos el botón para aceptar, en caso de que se ha introducido de forma errónea, esta mostrará un mensaje de error de conexión o nombre ya existente, y en caso contrario este procederá con la siguiente vista.
+
+La segunda vista será para la lista de espera para los jugadores, en la que nos mostrará un listado de jugadores conectados que nos ocupará 2/3 de la pantalla los cuales podremos seleccionar uno de ellos para retarles a una partida, para ellos en la otra 1/3 parte nos aparecerá el perfil del jugador seleccionado y podremos retarle o aceptar  

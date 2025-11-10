@@ -17,7 +17,7 @@ La tercera vista será una simple pantalla de carga, donde nos mostrará un text
 
 ### Vista 4 (Game)
 
-La cuarta vista será el preludio del juego, donde nos mostrará el campo de juego delimitado con una franja blanca con perímetro rectangular con los laterales menores con dos espacios vacíos que harán la función de porterías, el cual tendremos dos rectángulos mas pequeños que harán la función de jugador. En la parte superior, y de forma centrada, fuera del campo de juego, se mostrará un panel de puntuación inicial de "0 : 0" . En la parte central del campo se mostrará una ruleta que nos hará la función de seleccionar quien será asignado como el jugador 1, una vez elegido se remplazará ela ruleta por la pelota en la parte central y esta se dirigirá hacia el jugador 1. Una vez alcanzara la puntuación de 5 puntos uno de los jugadores, esta pasará a al vista final.
+La cuarta vista será el preludio del juego, donde nos mostrará el campo de juego delimitado con una franja blanca con perímetro rectangular con los laterales menores con dos espacios vacíos que harán la función de porterías, el cual tendremos dos rectángulos mas pequeños que harán la función de jugador. En la parte superior, y de forma centrada, fuera del campo de juego, se mostrará un panel de puntuación inicial de "0 : 0" . En la parte central del campo se mostrará una ruleta que nos hará la función de seleccionar quien será asignado como el jugador 1, una vez elegido se remplazará la ruleta por la pelota en la parte central y esta se dirigirá hacia el jugador 1. Una vez alcanzara la puntuación de 5 puntos uno de los jugadores, esta pasará a al vista final.
 
 ### Vista 5 (Game Over)
 
